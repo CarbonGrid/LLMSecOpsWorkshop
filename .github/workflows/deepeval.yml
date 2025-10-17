@@ -25,4 +25,4 @@ jobs:
       env:
         OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }} # Securely store your API key
       run: |
-        deep eval test run
+        deepeval test run
