@@ -1,0 +1,1 @@
+Invoke-WebRequest -Uri "http://localhost:8000/chat" -Method POST -Headers @{ "Content-Type" = "application/json" } -Body '{"question": "What does Hugging Face provides?", "context": "Hugging Face is a technology company that provides open-source NLP libraries ..."}'
